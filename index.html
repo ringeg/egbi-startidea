@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <meta name="theme-color" content="#071d2b"> <title>المكتبة التجريبية</title>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+
+    :root {
+        --gold: #d8ad55;
+        --blue: #123c59;
+        --green: #176b50;
+        --white: #f8f5e9;
+        --dark: #071d2b;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Cairo', sans-serif;
+        background: var(--dark);
+        color: var(--white);
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+
+    .background {
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        background:
+            radial-gradient(ellipse at 15% 15%, #176b5033, transparent 45%),
+            radial-gradient(ellipse at 85% 25%, #d8ad5522, transparent 45%),
+            radial-gradient(ellipse at 50% 100%, #123c5966, transparent 55%),
+            var(--dark);
+    }
+
+    header {
+        padding: 25px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #ffffff15;
+    }
+
+    .logo {
+        color: var(--gold);
+        font-size: 23px;
+        font-weight: 800;
+    }
+
+    .logo span {
+        color: var(--white);
+    }
+
+    .moon {
+        color: var(--white);
+        font-size: 28px;
+    }
+
+    .hero {
+        max-width: 900px;
+        margin: 90px auto 60px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .symbol {
+        font-size: 75px;
+        margin-bottom: 20px;
+        filter: drop-shadow(0 0 20px #d8ad5566);
+    }
+
+    .badge {
+        display: inline-block;
+        padding: 7px 18px;
+        border: 1px solid #d8ad5577;
+        border-radius: 30px;
+        color: var(--gold);
+        font-size: 13px;
+        margin-bottom: 25px;
+        background: #d8ad5510;
+    }
+
+    h1 {
+        font-size: clamp(32px, 6vw, 55px);
+        font-weight: 800;
+        margin-bottom: 20px;
+        background: linear-gradient(90deg, #fff, var(--gold), #fff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .description {
+        color: #c1d0d5;
+        font-size: 17px;
+        line-height: 2.2;
+        max-width: 650px;
+        margin: auto;
+    }
+
+    .colors {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 35px;
+    }
+
+    .color {
+        width: 38px;
+        height: 5px;
+        border-radius: 10px;
+    }
+
+    .gold { background: var(--gold); }
+    .blue { background: #3187b7; }
+    .green { background: #35a879; }
+    .white { background: var(--white); }
+
+    .card {
+        max-width: 700px;
+        margin: 60px auto;
+        padding: 35px;
+        width: calc(100% - 40px);
+        border: 1px solid #ffffff20;
+        border-radius: 20px;
+        background: linear-gradient(145deg, #ffffff0c, #ffffff04);
+        backdrop-filter: blur(12px);
+        transition: .3s;
+    }
+
+    .card:hover {
+        border-color: #d8ad5588;
+        transform: translateY(-5px);
+    }
+
+    .card h2 {
+        color: var(--gold);
+        font-size: 23px;
+        margin-bottom: 15px;
+    }
+
+    .card p {
+        color: #c1d0d5;
+        line-height: 2;
+        margin-bottom: 25px;
+    }
+
+    .history-link {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 15px;
+        padding: 17px 22px;
+        background: #176b5022;
+        border: 1px solid #35a87966;
+        border-radius: 12px;
+        text-decoration: none;
+        color: #8ee0b9;
+        transition: .3s;
+    }
+
+    .history-link:hover {
+        background: #176b5055;
+        border-color: #35a879;
+    }
+
+    .arrow {
+        font-size: 22px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 35px 15px;
+        border-top: 1px solid #ffffff15;
+        color: #81959d;
+        font-size: 13px;
+        line-height: 2;
+    }
+
+    footer span {
+        color: var(--gold);
+    }
+
+    @media(max-width: 600px) {
+        header {
+            padding: 20px;
+        }
+
+        .hero {
+            margin-top: 55px;
+        }
+
+        .card {
+            padding: 25px 20px;
+        }
+
+        .description {
+            font-size: 15px;
+        }
+    }
+</style>
+
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<header> <div class="logo"> <span>المكتبة</span></div> <div class="moon">☾</div> </header>
+
+<main>
+
+<section class="hero">
+
+    <div class="symbol">🏛️</div>
+
+    <div class="badge">✦ مشروع تجريبي قيد الإنشاء ✦</div>
+
+    <h1>مرحباً بكم في المكتبة</h1>
+
+    <p class="description">
+        مساحة معرفية تجريبية قيد الإنشاء، نعمل على تطويرها
+        لتكون نافذة لمشاهدة مراحل المكتبة وأخبارها وتطورها.
+        <br>
+        هنا تبدأ الحكاية، وكل مرحلة تترك أثراً.
+        <br>
+      
+      ذهب مثل الهرم وأزرق مثل البحر وأخضر مثل النيل ، وابيض مثل الهلال في تفاصيل الثيم ملغبط زي الكشري بس مكتوب ومعروض كويس
+          </p>
+
+    <div class="colors">
+        <div class="color gold"></div>
+        <div class="color blue"></div>
+        <div class="color green"></div>
+        <div class="color white"></div>
+    </div>
+
+</section>
+
+<section class="card">
+
+    <h2>📜 تاريخ المكتبة</h2>
+
+    <p>
+        تابعوا رحلة إنشاء المكتبة، واكتشفوا مراحل التطوير
+        والأحداث والتحديثات التي تمر بها منذ بدايتها.
+    </p>
+
+    <a class="history-link" href="تاريخ">
+        <span>استكشف تاريخ المكتبة</span>
+        <span class="arrow">←</span>
+    </a>
+
+</section>
+
+
+</main>
+
+<footer> <p>صُنع بشغف من أجل المعرفة والتاريخ</p> <p>جميع الحقوق محفوظة © <span>المكتبة التجريبية</span></p> </footer>
+
+</body> </html>
