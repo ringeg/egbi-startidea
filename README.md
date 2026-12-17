@@ -1,6 +1,6 @@
-# -startidea
+# egbi-startidea
 
-Welcome to **-startidea**!
+Welcome to **egbi-startidea**!
 
 ## About
 
@@ -8,11 +8,11 @@ This repository contains ...
 
 ## Live Demo
 
-[Visit Project](https://ringeg.github.io/-startidea)
+[Visit Project](https://ringeg.github.io/egbi-startidea)
 
 ## Repository
 
-[GitHub Repository](https://github.com/ringeg/-startidea)
+[GitHub Repository](https://github.com/ringeg/egbi-startidea)
 
 ---
 
