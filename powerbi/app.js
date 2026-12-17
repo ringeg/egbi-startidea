@@ -85,7 +85,7 @@ function createImageElement(lesson) {
   wrapper.title = "اضغط لتكبير الصورة";
 
   const baseName = lesson.image.replace(/\.[^/.]+$/, "");
-  const extensions = [".jpg", ".png", ".jpeg", ".webp"];
+  const extensions = [".jpeg",".jpg", ".png", ".jpeg", ".webp"];
 
   const img = document.createElement("img");
   img.alt = lesson.title;
