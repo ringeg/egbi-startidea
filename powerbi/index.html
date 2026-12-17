@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منصة Power BI التعليمية التفاعلية | من المبتدئ إلى المتقدم</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- شريط التنقل العلوي -->
+  <header class="topbar">
+    <div class="topbar-right">
+      <button id="menuToggle" class="icon-btn" aria-label="فتح القائمة الجانبية">☰</button>
+      <div class="brand" onclick="goHome()">
+        <span class="brand-icon">📊</span>
+        <div>
+          <h1>منصة Power BI التعليمية</h1>
+          <span class="brand-sub">تحويل الصور إلى دروس نظرية وتطبيقات عملية بلغة R</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="topbar-center">
+      <div class="progress-wrapper" title="تقدمك في إكمال الدروس">
+        <div class="progress-info">
+          <span id="progressText">0 / 19 دروس مكتملة</span>
+          <span id="progressPercent">0%</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div id="progressBarFill" class="progress-bar-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="topbar-left">
+      <input type="search" id="searchInput" placeholder="ابحث في الدروس والمفاهيم..." class="search-input" />
+      <button id="themeToggle" class="icon-btn" title="تبديل الوضع الداكن/الفاتح">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- القائمة الجانبية -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <h2>قائمة الدروس (0 - 18)</h2>
+        <button id="closeSidebar" class="icon-btn mobile-only">✕</button>
+      </div>
+      <div class="sidebar-home">
+        <button class="nav-item home-btn" onclick="goHome()">
+          <span>🏠</span> الصفحة الرئيسية
+        </button>
+      </div>
+      <ul id="lessonList" class="lesson-list"></ul>
+    </aside>
+
+    <!-- المحتوى الرئيسي -->
+    <main id="mainContent" class="main-content">
+      <!-- سيتم توليد المحتوى ديناميكياً -->
+    </main>
+  </div>
+
+  <!-- نافذة تكبير الصورة (Lightbox) -->
+  <div id="lightbox" class="lightbox hidden" onclick="closeLightbox(event)">
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+      <div class="lightbox-toolbar">
+        <span id="lightboxCaption">معاينة الصورة</span>
+        <div>
+          <button onclick="zoomImage(-0.25)" class="icon-btn" title="تصغير">➖</button>
+          <button onclick="zoomImage(0.25)" class="icon-btn" title="تكبير">➕</button>
+          <button onclick="resetZoom()" class="icon-btn" title="الحجم الأصلي">🔄</button>
+          <button onclick="closeLightbox()" class="icon-btn" title="إغلاق">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightboxImg" src="" alt="صورة الدرس المكبرة" />
+      </div>
+    </div>
+  </div>
+
+  <script src="lessons-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
